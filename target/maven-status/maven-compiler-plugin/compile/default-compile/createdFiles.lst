@@ -1,0 +1,15 @@
+com\webscraper\Main.class
+com\webscraper\SampleDataGenerator.class
+com\webscraper\config\MongoDBConfig.class
+com\webscraper\scrapers\UdacityScraper.class
+com\webscraper\models\Course.class
+com\webscraper\scrapers\HarvardScraper.class
+com\webscraper\utils\CourseCSVWriter.class
+com\webscraper\utils\CSVToMongoImporter.class
+com\webscraper\ScraperOrchestrator.class
+com\webscraper\scrapers\KhanAcademyScraper.class
+com\webscraper\scrapers\CodecademyScraper.class
+com\webscraper\scrapers\CourseraScraper.class
+com\webscraper\scrapers\EdXScraper.class
+com\webscraper\ImportMain.class
+com\webscraper\scrapers\BaseScraper.class

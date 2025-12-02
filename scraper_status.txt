@@ -1,0 +1,119 @@
+Mon Nov 24 10:39:20 EST 2025: Initializing driver for Khan Academy
+Mon Nov 24 10:39:20 EST 2025: Initializing driver for Udemy
+Mon Nov 24 10:39:20 EST 2025: Initializing driver for Class Central
+Mon Nov 24 10:39:20 EST 2025: Initializing driver for Coursera
+Mon Nov 24 10:39:20 EST 2025: Initializing driver for Harvard Online Learning
+Mon Nov 24 10:39:30 EST 2025: Driver initialized for Harvard Online Learning
+Mon Nov 24 10:39:30 EST 2025: Driver initialized for Khan Academy
+Mon Nov 24 10:39:30 EST 2025: Driver initialized for Udemy
+Mon Nov 24 10:39:30 EST 2025: Driver initialized for Coursera
+Mon Nov 24 10:39:30 EST 2025: Driver initialized for Class Central
+Mon Nov 24 10:41:40 EST 2025: Initializing driver for Khan Academy
+Mon Nov 24 10:41:40 EST 2025: Initializing driver for Harvard Online Learning
+Mon Nov 24 10:41:40 EST 2025: Initializing driver for Class Central
+Mon Nov 24 10:41:40 EST 2025: Initializing driver for Coursera
+Mon Nov 24 10:41:40 EST 2025: Initializing driver for Udemy
+Mon Nov 24 10:41:54 EST 2025: Driver initialized for Udemy
+Mon Nov 24 10:41:54 EST 2025: Driver initialized for Class Central
+Mon Nov 24 10:41:54 EST 2025: Driver initialized for Coursera
+Mon Nov 24 10:41:54 EST 2025: Driver initialized for Harvard Online Learning
+Mon Nov 24 10:41:54 EST 2025: Driver initialized for Khan Academy
+Mon Nov 24 10:42:01 EST 2025: Udemy - Page:  - URL: https://www.udemy.com/courses/
+Mon Nov 24 10:42:06 EST 2025: Class Central - Page: 12,100 Subjects, 250K Courses: Computer Science to Arts, Business to STEM | Class Central - URL: https://www.classcentral.com/subjects
+Mon Nov 24 10:42:14 EST 2025: Coursera - Page: Top Online Courses and Certifications [2025] | Coursera Learn Online - URL: https://www.coursera.org/courses
+Mon Nov 24 10:42:21 EST 2025: Harvard Online Learning - Page: Courses | Harvard University - URL: https://pll.harvard.edu/catalog
+Mon Nov 24 10:44:12 EST 2025: Initializing driver for Class Central
+Mon Nov 24 10:44:12 EST 2025: Initializing driver for Khan Academy
+Mon Nov 24 10:44:12 EST 2025: Initializing driver for Coursera
+Mon Nov 24 10:44:12 EST 2025: Initializing driver for Udemy
+Mon Nov 24 10:44:12 EST 2025: Initializing driver for Harvard Online Learning
+Mon Nov 24 10:44:19 EST 2025: Driver initialized for Class Central
+Mon Nov 24 10:44:19 EST 2025: Driver initialized for Harvard Online Learning
+Mon Nov 24 10:44:19 EST 2025: Driver initialized for Khan Academy
+Mon Nov 24 10:44:19 EST 2025: Driver initialized for Udemy
+Mon Nov 24 10:44:32 EST 2025: Class Central - Page: 12,100 Subjects, 250K Courses: Computer Science to Arts, Business to STEM | Class Central - URL: https://www.classcentral.com/subjects
+Mon Nov 24 10:44:36 EST 2025: Harvard Online Learning - Page: Courses | Harvard University - URL: https://pll.harvard.edu/catalog
+Mon Nov 24 10:44:56 EST 2025: Udemy - Page: Online Courses - Learn Anything, On Your Schedule | Udemy - URL: https://www.udemy.com/
+Mon Nov 24 10:44:58 EST 2025: Driver initialized for Coursera
+Mon Nov 24 10:45:06 EST 2025: Udemy: Found 11 course elements
+Mon Nov 24 10:45:11 EST 2025: Coursera - Page: Top Online Courses and Certifications [2025] | Coursera Learn Online - URL: https://www.coursera.org/courses
+Mon Nov 24 10:45:31 EST 2025: Coursera: Found 133 course elements
+2025-11-24 10:58:02: Error scraping Coursera: timeout: Timed out receiving message from renderer: 27.799
+  (Session info: headless chrome=119.0.6045.199)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [f537ac57b21654acfadb7ca88c7cec6e, get {url=https://www.coursera.org/courses}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 119.0.6045.199, chrome: {chromedriverVersion: 119.0.6045.105 (38c72552c5e..., userDataDir: /tmp/.org.chromium.Chromium...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:38567}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.20.0.3:4444/sessio..., se:cdpVersion: 119.0.6045.199, se:vnc: ws://172.20.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.20.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f537ac57b21654acfadb7ca88c7cec6e
+2025-11-24 10:58:02: Error scraping Udemy: timeout: Timed out receiving message from renderer: 27.676
+  (Session info: headless chrome=119.0.6045.199)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [9f8282badde5c96a5a561db6156c24c6, get {url=https://www.udemy.com/courses/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 119.0.6045.199, chrome: {chromedriverVersion: 119.0.6045.105 (38c72552c5e..., userDataDir: /tmp/.org.chromium.Chromium...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:35587}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.20.0.3:4444/sessio..., se:cdpVersion: 119.0.6045.199, se:vnc: ws://172.20.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.20.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9f8282badde5c96a5a561db6156c24c6
+2025-11-24 11:02:00: Error scraping Udemy: timeout: Timed out receiving message from renderer: 28.533
+  (Session info: headless chrome=119.0.6045.199)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [a9bb4736557c76725282e345f265557d, get {url=https://www.udemy.com/courses/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 119.0.6045.199, chrome: {chromedriverVersion: 119.0.6045.105 (38c72552c5e..., userDataDir: /tmp/.org.chromium.Chromium...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:33913}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.20.0.3:4444/sessio..., se:cdpVersion: 119.0.6045.199, se:vnc: ws://172.20.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.20.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a9bb4736557c76725282e345f265557d
+2025-11-24 11:02:22: Navigated to Coursera
+2025-11-24 11:02:27: Coursera: Current Page - Top Online Courses and Certifications [2025] | Coursera Learn Online
+2025-11-24 11:02:47: Coursera: Found 133 course elements
+2025-11-26 01:15:07: edX: Navigating to https://www.edx.org/search?tab=course
+2025-11-26 01:15:27: Navigated to Coursera
+2025-11-26 01:15:33: Coursera: Current Page - Top Online Courses and Certifications [2025] | Coursera Learn Online
+2025-11-26 01:15:54: Coursera: Found 133 course elements
+2025-11-26 01:16:09: edX: Found 40 course elements
+2025-11-26 01:44:39: Udacity: Navigating to https://www.udacity.com/courses/all
+2025-11-26 01:44:39: edX: Navigating to https://www.edx.org/search?tab=course
+2025-11-26 01:44:55: Navigated to Coursera
+2025-11-26 01:45:01: Coursera: Current Page - Top Online Courses and Certifications [2025] | Coursera Learn Online
+2025-11-26 01:45:21: Coursera: Found 133 course elements
+2025-11-26 01:45:35: edX: Found 40 course elements
+2025-11-26 01:46:14: Udacity: Found 0 course elements
+2025-11-26 02:07:36: Udacity: Navigating to https://www.udacity.com/courses/all
+2025-11-26 02:07:36: edX: Navigating to https://www.edx.org/search?tab=course
+2025-11-26 02:08:07: Error scraping Udacity: timeout: Timed out receiving message from renderer: 25.583
+  (Session info: headless chrome=119.0.6045.199)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1f3916f9200a61df0fc46f0a1e868d81, get {url=https://www.udacity.com/courses/all}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 119.0.6045.199, chrome: {chromedriverVersion: 119.0.6045.105 (38c72552c5e..., userDataDir: /tmp/.org.chromium.Chromium...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:39935}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.20.0.3:4444/sessio..., se:cdpVersion: 119.0.6045.199, se:vnc: ws://172.20.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.20.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1f3916f9200a61df0fc46f0a1e868d81
+2025-11-26 02:08:07: Error scraping Coursera: timeout: Timed out receiving message from renderer: 28.402
+  (Session info: headless chrome=119.0.6045.199)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [2b4f5945cfa2bb8303959a96e5d2fafa, get {url=https://www.coursera.org/courses}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 119.0.6045.199, chrome: {chromedriverVersion: 119.0.6045.105 (38c72552c5e..., userDataDir: /tmp/.org.chromium.Chromium...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:35559}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.20.0.3:4444/sessio..., se:cdpVersion: 119.0.6045.199, se:vnc: ws://172.20.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.20.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2b4f5945cfa2bb8303959a96e5d2fafa
+2025-11-26 02:08:51: edX: Found 40 course elements
+2025-11-26 12:45:51: Udacity: Navigating to https://www.udacity.com/courses/all
+2025-11-26 12:45:58: Navigated to Coursera
+2025-11-26 12:46:03: Coursera: Current Page - Top Online Courses and Certifications [2025] | Coursera Learn Online
+2025-11-26 12:46:21: Udacity: Found 24 course elements
+2025-11-26 12:46:23: Coursera: Found 133 course elements
+2025-11-26 12:46:25: edX: Navigating to https://www.edx.org/search?tab=course
+2025-11-26 12:47:08: edX: Found 40 course elements
+2025-11-26 12:57:59: Udacity: Navigating to https://www.udacity.com/courses/all
+2025-11-26 12:57:59: edX: Navigating to https://www.edx.org/search?tab=course
+2025-11-26 12:58:20: Navigated to Coursera
+2025-11-26 12:58:26: Coursera: Current Page - Top Online Courses and Certifications [2025] | Coursera Learn Online
+2025-11-26 12:58:44: Udacity: Found 24 course elements
+2025-11-26 12:58:47: Coursera: Found 133 course elements
+2025-11-26 12:58:58: edX: Found 40 course elements
+2025-11-26 13:17:16: edX: Navigating to https://www.edx.org/search?tab=course
+2025-11-26 13:17:16: Udacity: Navigating to https://www.udacity.com/courses/all
+2025-11-26 13:17:30: Navigated to Coursera
+2025-11-26 13:17:36: Coursera: Current Page - Top Online Courses and Certifications [2025] | Coursera Learn Online
+2025-11-26 13:17:53: Udacity: Found 24 course elements
+2025-11-26 13:17:56: Coursera: Found 133 course elements
+2025-11-26 13:18:09: edX: Found 40 course elements

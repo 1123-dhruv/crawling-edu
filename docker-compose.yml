@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  # Selenium Hub
+  selenium-hub:
+    image: selenium/hub:4.15.0
+    container_name: selenium-hub
+    ports:
+      - "4444:4444"
+      - "4442:4442"
+      - "4443:4443"
+    environment:
+      - SE_SESSION_REQUEST_TIMEOUT=300
+      - SE_NODE_SESSION_TIMEOUT=300
+
+  # Chrome Node
+  chrome:
+    image: selenium/node-chrome:4.15.0
+    container_name: selenium-chrome
+    depends_on:
+      - selenium-hub
+    environment:
+      - SE_EVENT_BUS_HOST=selenium-hub
+      - SE_EVENT_BUS_PUBLISH_PORT=4442
+      - SE_EVENT_BUS_SUBSCRIBE_PORT=4443
+      - SE_NODE_MAX_SESSIONS=5
+      - SE_NODE_SESSION_TIMEOUT=300
+    shm_size: '2gb'
+    ports:
+      - "5900:5900"
+
+  # Application container (optional - for running the scraper in Docker)
+  scraper-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: course-scraper
+    depends_on:
+      - selenium-hub
+      - chrome
+    environment:
+      - SELENIUM_HUB_URL=http://selenium-hub:4444
+    volumes:
+      - ./courses_data.csv:/app/courses_data.csv
+    command: ["mvn", "exec:java"]
+
+networks:
+  default:
+    name: scraper-network
